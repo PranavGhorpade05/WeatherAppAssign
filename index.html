@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <div class="logo">☀️ WeatherApp</div>
+            <nav class="nav">
+                <a href="favorites.html">Favorites ★</a>
+            </nav>
+        </header>
+
+        <div class="search">
+            <input type="text" class="search-input" placeholder="Enter city name" />
+            <button class="btn-search">Search</button>
+        </div>
+
+        <div class="error" style="display:none"></div>
+
+        <div class="loading" style="display:none"></div>
+
+        <div class="weather card" style="display:none"></div>
+
+        <p class="forecast-title" style="display:none">5 Day Forecast</p>
+        <div class="forecast"></div>
+    </div>
+
+    <script type="module" src="js/pages/home.js"></script>
+</body>
+
+</html>

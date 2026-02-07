@@ -1,0 +1,177 @@
+.page-header {
+  margin-bottom: 30px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.empty {
+  border: 2px dashed #309ce8;
+  background-color: #eaf5fd;
+  padding: 40px 20px;
+  border-radius: 14px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+  background-color: #fde68a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  color: #ca8a04;
+  font-size: 32px;
+}
+
+.text {
+  color: #475569;
+  font-size: 16px;
+  max-width: 480px;
+  margin: 0 auto 20px;
+  line-height: 1.5;
+}
+
+.btn {
+  padding: 12px 24px;
+  background-color: #309ce8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #1f86d1;
+}
+
+.favorites-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  margin-top: 30px;
+}
+
+.favorites-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.city {
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.icon {
+  width: 56px;
+  height: 56px;
+  background-color: #e0f2fe;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #309ce8;
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.name {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.weather-desc {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.city-temp-box {
+  display: none;
+  text-align: right;
+  margin-right: 10px;
+}
+
+.city-temp {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.city-low {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.btn-remove {
+  padding: 8px 14px;
+  background-color: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-remove:hover {
+  background-color: #fecaca;
+}
+
+.info-box {
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #fef9c3;
+  border: 1px solid #fde68a;
+  border-radius: 14px;
+  display: flex;
+  gap: 12px;
+}
+
+.info-icon {
+  color: #ca8a04;
+  font-size: 24px;
+  margin-top: 2px;
+}
+
+.info-title {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.info-text {
+  font-size: 14px;
+  color: #92400e;
+  line-height: 1.5;
+}
+
+@media (min-width: 640px) {
+  .city-temp-box {
+    display: block;
+  }
+}

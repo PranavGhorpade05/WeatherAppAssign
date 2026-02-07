@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+  }
+}
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+  }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      background-color: #f6f7f8;
+      color: #1f2933;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 20px;
+      color: #309ce8;
+    }
+
+    .nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+      color: #4e7997;
+    }
+
+    .nav a:hover {
+      color: #309ce8;
+    }
+
+    .search {
+      display: flex;
+      margin-bottom: 30px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    .search-input {
+      flex: 1;
+      padding: 12px;
+      border-radius: 8px 0 0 8px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+
+    .btn-search {
+      padding: 12px 20px;
+      border: none;
+      background-color: #309ce8;
+      color: white;
+      font-size: 16px;
+      border-radius: 0 8px 8px 0;
+      cursor: pointer;
+    }
+
+    .btn-search:hover {
+      background-color: #1f86d1;
+    }
+
+    .footer-div {
+      margin-top: 50px;
+      text-align: center;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 600px) {
+      .header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .nav a {
+        margin-left: 10px;
+      }
+    }
+
+    .loading {
+      margin: 40px auto;
+      text-align: center;
+      padding: 30px;
+    }
+
+    .spinner {
+      width: 48px;
+      height: 48px;
+      border: 5px solid #dbeafe;
+      border-top: 5px solid #309ce8;
+      border-radius: 50%;
+      margin: 0 auto 12px;
+      animation: spin 1s linear infinite;
+    }
+
+    .loading-text {
+      font-size: 16px;
+      color: #4e7997;
+      font-weight: 500;
+    }

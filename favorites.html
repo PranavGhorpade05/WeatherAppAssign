@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Favorite Cities - WeatherWise</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/favorites.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <header class="header">
+            <div class="logo">☀️ WeatherApp</div>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+            </nav>
+        </header>
+
+        <div class="page-header">
+            <h1 class="title">Favorite Cities</h1>
+            <p class="subtitle">
+                Quick access to the weather in the places you love.
+            </p>
+        </div>
+
+        <div class="search">
+            <input type="text" class="search-input" placeholder="Enter city name" />
+            <button class="btn-search">Search</button>
+        </div>
+
+        <div class="empty" style="display:none"></div>
+
+        <div class="fav-result" style="display:none"></div>
+
+        <div class="loading" style="display:none"></div>
+
+        <h2 class="favorites-title" style="display:none">Your Saved Locations</h2>
+        <div class="favorites-list"></div>
+    </div>
+
+    <script type="module" src="js/pages/favorites.js"></script>
+</body>
+
+</html>
